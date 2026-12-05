@@ -1,0 +1,7 @@
+# font-awesome depends on "default" only. The module under test comes from ./artifacts, deployed by
+# ci.build after this script.
+
+# A minimal template set: one page template ("empty") with a "pagecontent" area, so the specs can drop
+# the display icon component on a page. Same jar as in the bootstrap-icons and animate harnesses.
+- installOrUpgradeBundle: 'empty-templates-1.0.0.jar'
+  autoStart: true
