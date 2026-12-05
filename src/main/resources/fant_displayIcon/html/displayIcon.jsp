@@ -1,6 +1,7 @@
 <%@ page language="java" contentType="text/html;charset=UTF-8" %>
 <%@ taglib prefix="template" uri="http://www.jahia.org/tags/templateLib" %>
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<%@ taglib prefix="fn" uri="http://java.sun.com/jsp/jstl/functions" %>
 <%@ taglib prefix="fa" uri="http://font-awesome.com/taglibs" %>
 <%--@elvariable id="currentNode" type="org.jahia.services.content.JCRNodeWrapper"--%>
 
@@ -32,4 +33,4 @@
 <c:if test="${faBorder == true}">
     <c:set var="faBorderStr" value=" fa-border"/>
 </c:if>
-<i class="${fa:getPrefix(faIcon)}${' '}${faIcon}${faLargerStr}${faFixedWidthStr}${faAnimatedStr}${faRotatedFlippedStr}${faPulledStr}${faBorderStr}"></i>
+<i class="${fa:getPrefix(faIcon)}${' '}${fn:escapeXml(faIcon)}${faLargerStr}${faFixedWidthStr}${faAnimatedStr}${faRotatedFlippedStr}${faPulledStr}${faBorderStr}"></i>
